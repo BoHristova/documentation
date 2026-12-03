@@ -135,6 +135,20 @@ img[src='/search.png'] {
   align-items: center;
 }
 
+/* Adopter logos: show the variant that matches the active theme.
+   Mirrors the light/dark avatar swap in VPTeamMembersItem.vue. */
+.adopter-logo-dark {
+  display: none;
+}
+
+.dark .adopter-logo-dark {
+  display: block;
+}
+
+.dark .adopter-logo-light {
+  display: none;
+}
+
 @media (max-width: 640px) {
   .VPHome .VPTeamMembers.small .container {
     grid-template-columns: repeat(2, minmax(0, 1fr));
